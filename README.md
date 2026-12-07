@@ -2,6 +2,10 @@
 
 # Laravel Rust US Privacy Minors
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-us-privacy-minors?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-minors/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-us-privacy-minors/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-minors/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-us-privacy-minors?style=flat-square)](LICENSE.md)
+
 Minors under the US state privacy laws for [Laravel for Rust](https://laravel.com/rust): keep the age from age checks that expire (never the document, selfie or birth date), no targeted advertising or sale of a known minor's data without consent, under each state's minor age (13 in Virginia, 16 in Oregon, 17 in New Jersey, 18 in Colorado or Connecticut...), consent from a verified parent or guardian under 13 (COPPA), never under 18 in Maryland, optionally treat users with no age result as under 13, and guard routes with the `EnsureVerifiedAdult` middleware.
 
 Rust port of [jeffersongoncalves/laravel-us-privacy-minors](https://github.com/jeffersongoncalves/laravel-us-privacy-minors). The state rules come from [laravel-rust-us-privacy](https://github.com/jeffersongoncalves/laravel-rust-us-privacy).
