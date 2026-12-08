@@ -18,9 +18,9 @@ Rust port of [jeffersongoncalves/laravel-us-privacy-minors](https://github.com/j
 
 ```toml
 [dependencies]
-laravel-rust-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
-laravel-rust-us-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy" }
-laravel-rust-us-privacy-minors = { git = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy-minors" }
+laravel-rust-privacy = "0.2"
+laravel-rust-us-privacy = "0.1"
+laravel-rust-us-privacy-minors = "0.1"
 ```
 
 ```rust
