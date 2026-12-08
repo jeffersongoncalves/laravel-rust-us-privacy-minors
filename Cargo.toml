@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-us-privacy-minors"
+name = "jeffersongoncalves-laravel-rust-us-privacy-minors"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -8,10 +8,13 @@ license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy-minors"
 keywords = ["laravel", "privacy", "minors", "age-verification", "us-privacy"]
 
+[lib]
+name = "laravel_rust_us_privacy_minors"
+
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
-laravel-rust-privacy = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
-laravel-rust-us-privacy = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy" }
+jeffersongoncalves-laravel-rust-privacy = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+jeffersongoncalves-laravel-rust-us-privacy = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy" }
 serde_json = "1"
 
 [dev-dependencies]
